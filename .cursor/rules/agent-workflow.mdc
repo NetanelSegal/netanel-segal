@@ -29,7 +29,18 @@ For every non-trivial task:
 
 Exception: trivial follow-ups in the same approved thread (e.g. a typo fix the user just pointed at).
 
-## 4. Stack defaults
+## 4. Big tasks → subtasks → agents
+
+When a task is **large or multi-step** (touches many files, spans docs + code + design, or has independent workstreams):
+
+1. **Break it into subtasks** before doing any work. List each subtask with a clear outcome (not vague steps).
+2. **Include the subtask breakdown in the plan** and get user verification on the split — not just the end goal.
+3. **Spawn subagents only after the plan is approved.** Do not launch agents while requirements are still ambiguous.
+4. **Use agents for parallel, independent subtasks** (e.g. explore codebase in one area while another agent runs shell checks). One focused agent per subtask — not one agent for the entire parent task.
+5. **Keep orchestration in the parent agent.** Subagents return results; the parent synthesizes, resolves conflicts, and reports to the user.
+6. **Do not over-delegate.** Narrow questions → read/grep directly. Broad exploration → `explore` agent. Commands/git → `shell` agent. Multi-file implementation stays with the parent unless the user approves splitting it.
+
+## 5. Stack defaults
 
 - **Package manager:** pnpm only (`pnpm install`, `pnpm add`, `pnpm run`). Never npm or yarn.
 - **Framework:** Next.js 14 (App Router), TypeScript, Tailwind CSS.

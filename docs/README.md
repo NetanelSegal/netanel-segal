@@ -23,7 +23,7 @@ Central navigation and **strict access rules** for the personal brand portfolio 
 
 1. **Git status first.** Before any new task, run `git status`. If the working tree is unexpected, stop and ask. See [06-Development/agent-workflow.md](./06-Development/agent-workflow.md).
 2. **Do not guess.** Ask clarifying questions when requirements or design are unclear.
-3. **Plan → verify → execute.** Propose a plan and get user approval before non-trivial implementation.
+3. **Plan → verify → execute.** Propose a plan and get user approval before non-trivial implementation. Break large tasks into subtasks; spawn subagents only after approval.
 4. **Read before write.** Never implement, refactor, or delete without consulting the relevant lifecycle folder(s) below.
 5. **Upstream wins.** If `03-PRDs` conflicts with code, flag the conflict — do not silently override the PRD.
 6. **Archive is read-only.** Never update files in `99-Archive/`; move superseded docs there and create new versions in the active folder.

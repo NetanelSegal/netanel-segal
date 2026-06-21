@@ -43,6 +43,39 @@ Every non-trivial task follows this sequence:
 
 **Trivial exceptions:** typo fixes or single-line changes the user explicitly requested in the same thread.
 
+## Big tasks → subtasks → agents
+
+For **large or multi-step work**, decompose before executing:
+
+| Step | Action |
+|------|--------|
+| 1. Split | Break the approved goal into subtasks, each with a concrete deliverable |
+| 2. Show | Present the subtask list in the plan; ask the user to verify the breakdown |
+| 3. Delegate | After approval, spawn subagents for **independent** subtasks only |
+| 4. Orchestrate | Parent agent merges results, handles conflicts, updates the user |
+| 5. Avoid | One mega-agent for the whole task; agents before plan approval; guessing scope to split |
+
+### When to use subagents
+
+| Subtask type | Agent |
+|--------------|-------|
+| Broad codebase search / unfamiliar area | `explore` |
+| Git, pnpm, terminal, CI | `shell` |
+| Multi-step research + implementation mix | `generalPurpose` |
+| Single-file edit or known path | Parent agent directly — no subagent |
+
+### Example breakdown
+
+**User asks:** "Scaffold Next.js and wire up the projects page."
+
+**Subtasks (plan, then verify):**
+1. Scaffold Next.js 14 + Tailwind + TypeScript with pnpm
+2. Document route map in `04-Architecture`
+3. Build `/projects` page reading `projects.json`
+4. Add RTL + Hebrew layout shell
+
+Launch agents only for steps that can run in parallel without blocking each other (e.g. explore existing data shape while scaffolding — if user approves).
+
 ## Package manager
 
 **pnpm only.** Do not run `npm install`, `npm add`, or `yarn`.
