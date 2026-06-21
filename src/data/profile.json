@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "contact": {
+    "name": "נתנאל סגל",
+    "location": "ראשון לציון, ישראל",
+    "phone": "052-5700511",
+    "email": "segal.netanel4@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/netanel-segal",
+      "github": "https://github.com/netanelsegal"
+    },
+    "languages": [
+      {
+        "language": "עברית",
+        "proficiency": "שפת אם"
+      },
+      {
+        "language": "אנגלית",
+        "proficiency": "רמה גבוהה"
+      }
+    ],
+    "titles": [
+      "מפתח Full Stack",
+      "מפתח Full Stack ו-Frontend",
+      "מהנדס UI ומפתח Full Stack פרילאנס",
+      "מרצה ומנטור לפיתוח תוכנה"
+    ]
+  },
+  "summaries": {
+    "general": "מפתח Full Stack עם אוריינטציה למוצר, מתמחה באפליקציות MERN ו-Next.js 14 סקילביליות. מומחה בתרגום עיצובי Figma מורכבים לממשקים מושלמים (Pixel-perfect) תוך תכנון ארכיטקטורת Backend עתירת ביצועים בזמן אמת. ליוויתי והכשרתי מעל 250 מפתחי תוכנה.",
+    "frontend": "מפתח Full Stack עם דגש על Frontend ומומחה בתקשורת חזותית. מתמחה בבניית אפליקציות React/Next.js 14 בדגש על Core Web Vitals, ממשקי UI/UX רספונסיביים והטמעה ברמה גבוהה של עיצובי Figma. בעל יכולת מוכחת באספקת ארכיטקטורות Frontend מוכנות לפרודקשן.",
+    "backend": "מפתח Full Stack עם התמחות ב-Backend וארכיטקטורות שרת מורכבות באמצעות Node.js, Prisma ו-PostgreSQL. מומחה בהזרמת נתונים בזמן אמת (WebSockets), תכנון מסדי נתונים סקילביליים וסביבות Docker. בעל ניסיון עשיר כמנטור למעל 250 מפתחים."
+  },
+  "skills": {
+    "languages": [
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "Python",
+      "Java",
+      "HTML5",
+      "CSS3"
+    ],
+    "frontend": [
+      "React.js",
+      "Next.js 14 (App Router)",
+      "Tailwind CSS",
+      "SCSS",
+      "Mapbox-GL",
+      "Framer Motion"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "Socket.io",
+      "RESTful APIs",
+      "Prisma",
+      "Docker"
+    ],
+    "databases_cloud": [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Supabase",
+      "Firebase",
+      "GCP",
+      "AWS S3"
+    ],
+    "tools_design": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Cursor (AI-Powered Dev)",
+      "npm",
+      "Zod",
+      "Figma",
+      "UI/UX Implementation",
+      "Responsive Design",
+      "Agile/Scrum"
+    ]
+  },
+  "experience": [
+    {
+      "id": "freelance_2019_2023",
+      "title": "מפתח Full Stack (פרילאנס)",
+      "company": null,
+      "location": "ראשון לציון / מרחוק",
+      "period": "2019 - 2023",
+      "description": "פיתוח מקצה לקצה של אפליקציות אינטרנט מודרניות עבור לקוחות, תוך ניהול מלא של הארכיטקטורה, המימוש והפריסה.",
+      "bullets": [
+        "הובלת פיתוח מקצה לקצה של אפליקציות אינטרנט דינמיות, ניהול מחזור החיים הטכני המלא מארכיטקטורת מסדי נתונים ועד לפריסה (Deployment).",
+        "בניית אפליקציות Full Stack עתירות ביצועים באמצעות Next.js 14, TypeScript ו-React, בשילוב מסדי נתונים בענן כמו Supabase ו-Firebase.",
+        "תרגום לוגיקה עסקית מורכבת לפתרונות שרת סקילביליים תוך הבטחת מימוש UI/UX חלק ועיצוב רספונסיבי.",
+        "המרת עיצובי Figma מורכבים ברזולוציה גבוהה לאפליקציות Frontend מוכנות לפרודקשן, תוך הקפדה על דיוק מקסימלי (Pixel-perfect).",
+        "אופטימיזציה של ביצועי צד-לקוח, Core Web Vitals ורספונסיביות לכלל המכשירים תוך שילוב שירותי Backend מהירים."
+      ]
+    },
+    {
+      "id": "lecturer_ort_singalovski",
+      "title": "מרצה ומנטור - פיתוח תוכנה",
+      "company": "מכללה טכנולוגית מובילה",
+      "period": "2023 - היום",
+      "description": "הוראה וליווי סטודנטים במסלול פיתוח תוכנה, עם דגש על טכנולוגיות Full Stack ו-Frontend מודרניות.",
+      "bullets": [
+        "הדרכה וחניכה של מעל 250 סטודנטים בקורסי Full Stack (JavaScript, React, Node.js, Python, Java).",
+        "ביצוע סקירות קוד (Code Reviews) מעמיקות, אופטימיזציה של אלגוריתמים ופתרון בעיות (Debugging) בפרויקטים מורכבים של סטודנטים.",
+        "כתיבת חומרי לימוד מקיפים ותרגילים מעשיים המתרגמים מושגי ארכיטקטורת Backend ו-UI מורכבים לפרויקטים מעשיים.",
+        "התמקדות בארכיטקטורת רכיבים, ניהול סטייט (State Management) ושיטות עבודה מומלצות (Best Practices) ב-Frontend."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "cs_open_uni",
+      "institution": "האוניברסיטה הפתוחה",
+      "program": "מדעי המחשב (.B.Sc)",
+      "period": "2025 - היום"
+    },
+    {
+      "id": "practical_software_engineer_ort",
+      "institution": "מכללה טכנולוגית מובילה",
+      "program": "הנדסאי תוכנה",
+      "period": "2024 - 2025"
+    },
+    {
+      "id": "certified_software_technician_ort",
+      "institution": "מכללה טכנולוגית מובילה",
+      "program": "טכנאי תוכנה מוסמך",
+      "period": "2023 - 2024"
+    },
+    {
+      "id": "graphic_design_peer",
+      "institution": "מכללת פייר",
+      "program": "עיצוב גרפי ותקשורת חזותית",
+      "period": "2019 - 2020"
+    }
+  ]
+}

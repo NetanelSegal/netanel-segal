@@ -1,0 +1,36 @@
+---
+description: Mandatory agent workflow — git check, ask before guessing, plan before acting
+alwaysApply: true
+---
+
+# Agent Workflow (mandatory)
+
+## 1. Git status first
+
+Before starting **any new task**, run `git status` (and `git diff` if there are changes).
+
+- Report branch, uncommitted changes, and untracked files.
+- If the working tree is unexpected (unrelated edits, merge conflicts, or dirty state the user did not mention), **stop and ask** how to proceed before making changes.
+- Do not assume the user wants uncommitted work discarded, stashed, or committed.
+
+## 2. Do not guess
+
+- If requirements, scope, design, or file targets are unclear, **ask questions**.
+- Do not invent product decisions, APIs, copy, or architecture not documented in `docs/` or confirmed by the user.
+- Read relevant `docs/` folders (see `docs/README.md`) before implementing.
+
+## 3. Plan → verify → execute
+
+For every non-trivial task:
+
+1. **Propose a short plan** (what will change, which files, order of steps).
+2. **Ask for verification** before writing code or deleting files.
+3. Execute only after the user approves (or explicitly says to proceed).
+
+Exception: trivial follow-ups in the same approved thread (e.g. a typo fix the user just pointed at).
+
+## 4. Stack defaults
+
+- **Package manager:** pnpm only (`pnpm install`, `pnpm add`, `pnpm run`). Never npm or yarn.
+- **Framework:** Next.js 14 (App Router), TypeScript, Tailwind CSS.
+- See `docs/02-Frameworks/stack.md` for locked decisions.

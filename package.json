@@ -1,0 +1,7 @@
+{
+  "name": "netanel-segal-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal brand portfolio website — Hebrew RTL, Next.js 14",
+  "packageManager": "pnpm@10.25.0"
+}

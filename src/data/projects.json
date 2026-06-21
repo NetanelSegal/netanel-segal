@@ -1,0 +1,233 @@
+[
+  {
+    "id": "trip-track",
+    "name": "Trip Track - ניהול לוגיסטיקת נסיעות",
+    "type": "technical",
+    "tagline": "פלטפורמת תכנון ולוגיסטיקה מקיפה למסלולי טיול מורכבים.",
+    "summary": "מערכת ניהול נסיעות ברמת Enterprise הכוללת מעקב בזמן אמת, שיתוף פעולה בין משתמשים ותכנון לוגיסטי רחב.",
+    "description": "Trip Track היא אפליקציית Full-Stack חזקה שנועדה להתמודד עם המורכבות של תכנון נסיעות. המערכת כוללת אינטגרציות של מפות בזמן אמת, אימות משתמשים מאובטח ולוח בקרה מרכזי לניהול טיולים, משתתפים ומסלולים.",
+    "techStack": {
+      "frontend": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+      "backend": ["Node.js", "Express"],
+      "database": ["MongoDB", "Mongoose"],
+      "devOps": ["Docker", "Playwright E2E", "GitHub Actions"]
+    },
+    "narrative": {
+      "problem": "סנכרון נתונים מורכבים ומקוננים של נסיעות בין מספר משתמשים בו-זמנית.",
+      "solution": "מימוש סכימת Mongoose חזקה עם וולידציה של Zod להבטחת תקינות הנתונים בעדכונים בזמן אמת.",
+      "outcome": "כלי אמין ביותר לניהול לוגיסטיקה קבוצתית, שיפור יעילות התכנון ושמירה על מעל 95% כיסוי בדיקות."
+    },
+    "features": [
+      {
+        "title": "תכנון מסלול דינמי",
+        "description": "ניהול מסלולים מרכזי עם תמיכה ביעדים מרובים ועדכונים בזמן אמת."
+      },
+      {
+        "title": "אינטגרציית מפות חיה",
+        "description": "תצוגות מפות אינטראקטיביות להמחשת מסלולי נסיעה ולוגיסטיקה."
+      }
+    ],
+    "media": {
+      "heroImage": "assets/projects/trip-track/hero.png",
+      "logo": "assets/projects/trip-track/logo.svg"
+    },
+    "metadata": {
+      "role": "ארכיטקט מוביל ומפתח Full-Stack",
+      "year": "2025"
+    }
+  },
+  {
+    "id": "miryam",
+    "name": "Miryam - פלטפורמת ניהול אירועים",
+    "type": "technical",
+    "tagline": "ניהול חכם ואינטראקטיבי לאירועים מורכבים בזמן אמת.",
+    "summary": "אפליקציית Full-Stack מתקדמת לניהול אירועים, המשלבת Firebase ליכולות זמן אמת ועיצוב מוקפד.",
+    "description": "Miryam היא מערכת לניהול אירועים המאפשרת למארגנים ולמשתתפים לתקשר ולנהל את לוח הזמנים, המשאבים והפעילויות באירוע בצורה חלקה ומהירה.",
+    "techStack": {
+      "frontend": ["React 19", "TypeScript", "Tailwind CSS 4", "Framer Motion"],
+      "backend": ["Firebase Functions", "Firestore"],
+      "database": ["Firestore"],
+      "devOps": ["Vercel", "Firebase Hosting"]
+    },
+    "narrative": {
+      "problem": "ניהול שינויים של הרגע האחרון באירועים מרובי משתתפים ועדכון כלל הצדדים.",
+      "solution": "שימוש ב-Firestore Real-time updates וארכיטקטורת Serverless המבטיחה סנכרון מיידי בין כל המכשירים.",
+      "outcome": "שיפור משמעותי בחוויית הניהול וצמצום אי-הבנות לוגיסטיות בזמן אירועים חיים."
+    },
+    "features": [
+      {
+        "title": "לוח זמנים אינטראקטיבי",
+        "description": "עדכונים חיים על פעילויות ושינויים בלוח הזמנים של האירוע."
+      },
+      {
+        "title": "מערכת התראות בזמן אמת",
+        "description": "דחיפת עדכונים קריטיים למשתמשים ישירות לסמארטפון."
+      }
+    ],
+    "media": {
+      "heroImage": "assets/projects/miryam/hero.png",
+      "gallery": ["assets/projects/miryam/party-zone.png", "assets/projects/miryam/dashboard.png"]
+    },
+    "metadata": {
+      "role": "מפתח Full-Stack מוביל",
+      "year": "2026"
+    }
+  },
+  {
+    "id": "fast-struct",
+    "name": "Fast Struct - מותג ופלטפורמת בנייה",
+    "type": "hybrid",
+    "tagline": "סינרגיה בין זהות מותג עוצמתית לטכנולוגיית בנייה מודולרית.",
+    "summary": "פיתוח מקצה לקצה של השפה החזותית והתשתית הדיגיטלית עבור מובילה בתחום הבנייה המודרנית.",
+    "description": "הפרויקט עבור Fast Struct דרש שילוב של מיתוג תעשייתי יוקרתי עם פלטפורמת Next.js עתירת ביצועים. הפתרון כלל יצירת לוגו ומערכת חזותית מודולרית שהוכתבה לתוך ממשק המשתמש, לצד כלים טכניים להצגת מערכות בנייה מורכבות.",
+    "design_spec": {
+      "tools": ["Figma", "Adobe Illustrator"],
+      "branding": {
+        "concept": "יעילות תעשייתית המיוצגת על ידי גריד מודולרי ושפה טיפוגרפית נקייה.",
+        "colors": ["#1E3A8A", "#F3F4F6"]
+      }
+    },
+    "technical_spec": {
+      "techStack": {
+        "frontend": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        "backend": ["Next.js API Routes"],
+        "devOps": ["Vercel", "PNPM"]
+      },
+      "features": [
+        {
+          "title": "סייר מודולים אינטראקטיבי",
+          "description": "ממשק המאפשר חקירה ויזואלית של יחידות בנייה מראש."
+        },
+        {
+          "title": "מרכז משאבים דיגיטלי",
+          "description": "מערכת משולבת להגשת מסמכים טכניים וקטלוגים לאנשי מקצוע."
+        }
+      ]
+    },
+    "narrative": {
+      "problem": "הצגת נתונים תעשייתיים כבדים ומורכבים בדרך שתרגיש מודרנית ונגישה.",
+      "solution": "פיתוח שפה עיצובית מודולרית שהוטמעה ישירות לתוך ה-Codebase, תוך שימוש באנימציות עדינות ופריסות גריד אופטימליות.",
+      "outcome": "מיתוג של Fast Struct כמובילה טכנולוגית, עם פלטפורמה שמייצרת אמון ולידים איכותיים בעולם הבנייה."
+    },
+    "media": {
+      "heroImage": "assets/projects/fast-struct/hero.png",
+      "logo": "assets/projects/fast-struct/logo.png",
+      "gallery": ["assets/projects/fast-struct/modular-system.png"]
+    },
+    "metadata": {
+      "role": "מעצב מותג וארכיטקט Full-Stack",
+      "year": "2026"
+    }
+  },
+  {
+    "id": "shirans-portfolio",
+    "name": "שירן גלעד - פתרון מיתוג ופיתוח מלא",
+    "type": "hybrid",
+    "tagline": "חוויה דיגיטלית שלמה לאדריכלות ועיצוב פנים - מהלוגו ועד הקוד.",
+    "summary": "תהליך עיצוב ופיתוח מקיף הכולל יצירת זהות מותג (Branding) ובניית אפליקציית פורטפוליו מתקדמת.",
+    "description": "עבור האדריכלית שירן גלעד, נוצר פתרון הוליסטי המתחיל בבניית שפה חזותית נקייה ומקצועית (לוגו, כרטיסי ביקור, ניירת) וממשיך לפיתוח פלטפורמת React מלאה עם מחשבון עלויות ולוח ניהול.",
+    "design_spec": {
+      "tools": ["Affinity Designer", "Adobe Illustrator"],
+      "branding": {
+        "concept": "מינימליזם אדריכלי המדגיש את החומר והחלל.",
+        "colors": ["#1A1A1A", "#F5F5F5"]
+      }
+    },
+    "technical_spec": {
+      "techStack": {
+        "frontend": ["React", "TypeScript", "Vite", "Tailwind CSS", "Framer Motion"],
+        "backend": ["Node.js", "Express"],
+        "database": ["PostgreSQL", "Prisma ORM"],
+        "devOps": ["Vercel", "Railway"]
+      },
+      "features": [
+        {
+          "title": "מחשבון עלויות אינטראקטיבי",
+          "description": "כלי ייחודי לייצור לידים המבוסס על פרמטרים תכנוניים."
+        },
+        {
+          "title": "ניהול תוכן (CMS) בהתאמה אישית",
+          "description": "ממשק ניהול מלא להעלאת פרויקטים וניהול פניות."
+        }
+      ]
+    },
+    "narrative": {
+      "problem": "הצורך לשדר יוקרה ודיוק אדריכלי גם בחלק הטכני של האתר (מהירות, סינון, נוחות).",
+      "solution": "שילוב בין עיצוב מותג מינימליסטי לבין פיתוח Frontend אופטימלי הכולל אנימציות פריסה חלקות וטעינה עצלנית.",
+      "outcome": "נוכחות דיגיטלית חזקה שהביאה לעלייה משמעותית באיכות הפניות וסגירת עסקאות חדשות."
+    },
+    "media": {
+      "heroImage": "assets/projects/shirans-branding/shirans-hero-branding.png",
+      "logo": "assets/projects/shirans-portfolio/logo.svg",
+      "gallery": [
+        "assets/projects/shirans-portfolio/project-1.jpg",
+        "assets/projects/shirans-portfolio/project-2.jpg",
+        "assets/projects/shirans-branding/shirans-branding-detail.png"
+      ]
+    },
+    "metadata": {
+      "role": "מנהל קריאייטיב ומפתח Full-Stack",
+      "year": "2025"
+    }
+  },
+  {
+    "id": "pokebar",
+    "name": "PokeBar - מיתוג וחוויה קולינרית",
+    "type": "design",
+    "tagline": "עיצוב זהות ויזואלית רעננה לעולם האוכל המהיר הבריא.",
+    "summary": "פיתוח שפה עיצובית שלמה למסעדת Poke, כולל עיצוב חלל, תפריטים ומיתוג סביבתי.",
+    "description": "PokeBar הוא פרויקט מיתוג רחב היקף הכולל את כל נקודות המגע של הלקוח עם המותג - משלט הכניסה ועד לעיצוב הקירות הפנימיים והתפריטים הדיגיטליים והמודפסים.",
+    "design_spec": {
+      "tools": ["Adobe Illustrator", "Photoshop"],
+      "branding": {
+        "concept": "רעננות טרופית בשילוב עם קווים מודרניים ומהירים.",
+        "colors": ["#FF6B6B", "#4ECDC4", "#FFE66D"]
+      }
+    },
+    "narrative": {
+      "problem": "יצירת בידול בשוק תחרותי של אוכל מהיר תוך שמירה על תחושת טריות ובריאות.",
+      "solution": "שימוש בצבעוניות עזה ואלמנטים גרפיים אורגניים המוטמעים בכל חלל המסעדה ובחומרי השיווק.",
+      "outcome": "זהות מותג זכירה ובולטת המושכת קהל צעיר ומודע לבריאות, ויוצרת חוויית אכילה ייחודית."
+    },
+    "media": {
+      "heroImage": "assets/projects/pokebar/Free Restuaurant Wall Mockup.png",
+      "gallery": [
+        "assets/projects/pokebar/57345.png",
+        "assets/projects/pokebar/A4_Brochure_Mockup_1.png",
+        "assets/projects/pokebar/Double_Vertical_3.png",
+        "assets/projects/pokebar/Free Concrete Wall Billboard Mockup.png"
+      ]
+    },
+    "metadata": {
+      "role": "מעצב גרפי ומאפיין חווית מותג",
+      "year": "2026"
+    }
+  },
+  {
+    "id": "timeless-electronix",
+    "name": "Timeless Electronix - חנות קונספט טכנולוגית",
+    "type": "technical",
+    "tagline": "פלטפורמת מסחר אלקטרוני מודרנית למוצרי אלקטרוניקה.",
+    "summary": "בניית חנות מקוונת עם דגש על חוויית משתמש חלקה, ניהול מלאי ואינטגרציות תשלום.",
+    "description": "Timeless Electronix היא חנות אינטרנטית המציעה חווית קנייה פרימיום למוצרי טכנולוגיה, עם דגש על ביצועים גבוהים ועיצוב נקי.",
+    "techStack": {
+      "frontend": ["React", "TypeScript", "Tailwind CSS"],
+      "backend": ["Node.js", "Express"],
+      "database": ["PostgreSQL"],
+      "devOps": ["Vercel"]
+    },
+    "narrative": {
+      "problem": "יצירת חווית רכישה מהירה ואמינה המשרה ביטחון בלקוחות בעת רכישת מוצרים יקרים.",
+      "solution": "אופטימיזציה של תהליך ה-Checkout ושימוש בארכיטקטורת Frontend מודרנית להפחתת זמני טעינה.",
+      "outcome": "פלטפורמת מסחר יציבה עם אחוזי המרה גבוהים וניהול קל ויעיל של קטלוג המוצרים."
+    },
+    "media": {
+      "heroImage": "assets/projects/timeless-electronix/hero.png",
+      "logo": "assets/projects/timeless-electronix/logo.svg"
+    },
+    "metadata": {
+      "role": "מפתח Full-Stack",
+      "year": "2025"
+    }
+  }
+]
